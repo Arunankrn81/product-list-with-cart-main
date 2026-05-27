@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="container">
+
+    <section class="products-section">
+      <h1>Desserts</h1>
+
+      <div class="products" id="products"></div>
+    </section>
+
+    <aside class="cart-section">
+
+      <h2>Your Cart (<span id="cart-count">0</span>)</h2>
+
+      <div id="cart-items">
+
+        <div class="empty-cart">
+          <img src="./assets/images/illustration-empty-cart.svg" alt="">
+          <p>Your added items will appear here</p>
+        </div>
+
+      </div>
+
+    </aside>
+
+  </main>
+
+  <div class="modal hidden" id="modal">
+
+    <div class="modal-content">
+
+      <img src="./assets/images/icon-order-confirmed.svg" alt="">
+
+      <h2>Order Confirmed</h2>
+
+      <p>We hope you enjoy your food!</p>
+
+      <div id="modal-items"></div>
+
+      <button id="new-order-btn">
+        Start New Order
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
